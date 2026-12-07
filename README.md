@@ -1,56 +1,67 @@
-# Welcome to your Expo app 👋
+# Cek Cuaca
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikasi cuaca sederhana yang dibuat dengan **React Native Expo** dan **TypeScript**.
+Pengguna bisa mencari kota mana pun di dunia dan melihat suhu, kondisi cuaca,
+serta kecepatan angin saat ini. Data diambil dari [Open-Meteo API](https://open-meteo.com/)
+yang gratis dan tidak memerlukan API key.
 
-## Get started
+## Fitur
 
-1. Install dependencies
+- Pencarian cuaca berdasarkan nama kota (dalam negeri maupun luar negeri)
+- Menampilkan suhu, kondisi cuaca (dengan ikon), dan kecepatan angin
+- Indikator loading saat data dimuat
+- Pesan error jika kota tidak ditemukan atau koneksi gagal
 
+## Tampilan Aplikasi
+
+### Kota default (Bandung)
+<img width="1220" height="2712" alt="WhatsApp Image 2026-12-07 at 16 12 38" src="https://github.com/user-attachments/assets/fa83d4ea-4101-4339-8da4-6554e88c3193" />
+
+### Kota lain di Indonesia (Surabaya)
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-07 at 16 12 36" src="https://github.com/user-attachments/assets/c76cf718-ca1f-4181-a1c9-d994ab122412" />
+
+### Kota internasional (Madrid)
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-07 at 16 12 37" src="https://github.com/user-attachments/assets/798d168e-f218-4595-8396-8f8d4b14fb35" />
+
+### Kota tidak ditemukan
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-07 at 16 12 38 (1)" src="https://github.com/user-attachments/assets/def57930-fe50-4431-9701-ba59f3b9b9b1" />
+
+
+## Teknologi
+
+- React Native + Expo (Expo Router)
+- TypeScript
+- Open-Meteo Geocoding API dan Forecast API
+- EAS Build untuk membuat APK
+
+## Cara Menjalankan
+
+1. Clone repository
+   ```bash
+   git clone https://github.com/miraj994/weather-app.git
+   cd weather-app
+   ```
+2. Install dependensi
    ```bash
    npm install
    ```
-
-2. Start the app
-
+3. Jalankan server pengembangan
    ```bash
    npx expo start
    ```
+4. Scan QR code dengan aplikasi **Expo Go** di HP.
 
-In the output, you'll find options to open the app in a
+## Struktur Proyek
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+src/
+├── app/
+│   ├── _layout.tsx      # Layout utama Expo Router
+│   └── index.tsx        # Layar utama (pencarian & tampilan cuaca)
+└── services/
+    └── weatherApi.ts    # Pemanggilan API dan pemetaan kode cuaca
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Pembuat
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Miraj Jamal Sidik ([@miraj994](https://github.com/miraj994))
