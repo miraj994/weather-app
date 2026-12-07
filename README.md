@@ -27,6 +27,14 @@ yang gratis dan tidak memerlukan API key.
 <img width="576" height="1280" alt="WhatsApp Image 2026-12-07 at 16 12 38 (1)" src="https://github.com/user-attachments/assets/def57930-fe50-4431-9701-ba59f3b9b9b1" />
 
 
+## Unduh Aplikasi (Android)
+
+[Unduh APK (GitHub Releases)](https://github.com/miraj994/weather-app/releases/download/v1.0.0/cek-cuaca.apk)
+
+Setelah diunduh, buka file APK di HP dan izinkan **instal dari sumber tidak dikenal**
+jika diminta.
+
+
 ## Teknologi
 
 - React Native + Expo (Expo Router)
